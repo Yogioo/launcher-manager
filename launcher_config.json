@@ -1,0 +1,37 @@
+{
+  "programs": [
+    {
+      "name": "Ollama",
+      "command": "ollama.exe serve",
+      "cwd": null,
+      "enabled": true,
+      "auto_start": true
+    },
+    {
+      "name": "GraphicClicker",
+      "command": "python main.py",
+      "cwd": "E:/Projects/GraphicClicker",
+      "enabled": true,
+      "auto_start": true
+    },
+    {
+      "name": "PasteManager",
+      "command": "python main.py",
+      "cwd": "E:/Projects/PasteManager",
+      "enabled": true,
+      "auto_start": true
+    },
+    {
+      "name": "WM",
+      "command": "python main.py",
+      "cwd": "E:/Projects/wm",
+      "enabled": true,
+      "auto_start": true
+    }
+  ],
+  "ui": {
+    "auto_scroll": true,
+    "minimize_to_tray": true,
+    "start_minimized": false
+  }
+}
