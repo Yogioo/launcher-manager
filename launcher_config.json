@@ -1,16 +1,16 @@
 {
   "programs": [
     {
-      "name": "Ollama",
-      "command": "ollama.exe serve",
-      "cwd": null,
+      "name": "GraphicClicker",
+      "command": "python main.py",
+      "cwd": "E:/Projects/GraphicClicker",
       "enabled": true,
       "auto_start": true
     },
     {
-      "name": "GraphicClicker",
-      "command": "python main.py",
-      "cwd": "E:/Projects/GraphicClicker",
+      "name": "AI2Client",
+      "command": "install-and-run.bat",
+      "cwd": "E:/Projects/AIClient-2-API",
       "enabled": true,
       "auto_start": true
     },
@@ -25,6 +25,13 @@
       "name": "WM",
       "command": "python main.py",
       "cwd": "E:/Projects/wm",
+      "enabled": true,
+      "auto_start": true
+    },
+    {
+      "name": "WM",
+      "command": "hermes_gateway.bat",
+      "cwd": "C:/Users/12737/AppData/Local/hermes",
       "enabled": true,
       "auto_start": true
     }
